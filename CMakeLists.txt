@@ -7,7 +7,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 set(CMAKE_AUTOMOC ON)
 
-find_package(Qt6 6.5 REQUIRED COMPONENTS Widgets)
+find_package(Qt6 6.5 REQUIRED COMPONENTS Concurrent Widgets)
 
 add_executable(cobolt-edge
     src/DesignTokens.h
@@ -18,5 +18,5 @@ add_executable(cobolt-edge
     src/main.cpp
 )
 
-target_link_libraries(cobolt-edge PRIVATE Qt6::Widgets)
+target_link_libraries(cobolt-edge PRIVATE Qt6::Concurrent Qt6::Widgets)
 target_compile_features(cobolt-edge PRIVATE cxx_std_17)

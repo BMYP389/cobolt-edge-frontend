@@ -4,9 +4,13 @@ A Qt 6 Widgets starter application for a future Xbox 360 game library and launch
 
 ## Current scope
 
-This repository currently provides the desktop application shell, CMake project, and a small reusable dark-theme token set. It does not discover games, launch Xenia Edge, or implement a library workflow. `.iso` and `.xex` are the intended initial game-image formats; neither is supported by this starter yet. `.xiso` is out of scope.
+The app recursively discovers `.iso` files in library folders you select, remembers those folders, and displays the results in a searchable, sortable library. Choose your Xenia Edge executable in the library page to enable per-game launch buttons; Cobolt Edge passes the selected ISO path as the positional target and leaves Xenia's graphics settings unchanged. `.xex` support is not implemented yet; `.xiso` is out of scope.
 
 The `assets` directories are placeholders for future app-owned branding, fonts, and icons. Do not add copyrighted game artwork or game files.
+
+## About and credits
+
+Cobolt Edge is an independent frontend inspired by [Xenia Edge](https://github.com/has207/xenia-edge) and [NXRS](https://github.com/ChrisColeTech/nxrs). It is not affiliated with or endorsed by those projects, and this starter contains no code from them. See each repository for its project details and license.
 
 ## Windows prerequisites
 
